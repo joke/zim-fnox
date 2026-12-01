@@ -14,7 +14,7 @@
   # generating completions
   local compfile=$1/functions/_fnox
   if [[ ! -e $compfile || $compfile -ot $command ]]; then
-    $command complete --shell zsh >| $compfile
+    $command complete zsh >| $compfile
     print -u2 -PR "* Detected a new version 'fnox'. Regenerated completions."
   fi
 } ${0:h}

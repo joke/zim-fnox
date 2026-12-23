@@ -1,2 +1,5 @@
 *.zwc
 fnox-activate.zsh
+.*.stamp
+.*.tmp.*
+*.zwc.old

@@ -5,4 +5,4 @@
 # fnox for test/smoke.zsh
 fnox = "1.55.0"
 # the fnox completion calls usage
-usage = "7.7.0"
+usage = "7.8.0"
